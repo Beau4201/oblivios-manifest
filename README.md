@@ -25,6 +25,9 @@
 > ([ADR-171](https://github.com/Beau4201/oblivios-docs/blob/main/docs/governance/decision-log.md)). This repository holds no source
 > trees: only a list of revisions and the records that justify them.
 
+> **Guides.** [Start here](https://oblivios.dev/guide/start) says what ObliviOS is and is not. [Build with it](https://oblivios.dev/guide/build)
+> is a build guide for a Pixel 7a and a Pixel 10a; each command in it is marked as verified or not run.
+
 ## What this is
 
 An Android tree is assembled from over a thousand upstream projects, each at an exact revision. GrapheneOS publishes that list as the
