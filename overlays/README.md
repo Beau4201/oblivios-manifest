@@ -21,6 +21,12 @@ per ObliviOS patch package of `oblivios-platform`, with the upstream projects it
 | `vendor/adevtool` | `oblivios-platform/memory/zram-size/` |
 | `frameworks/base`, `vendor/adevtool` | `oblivios-platform/passwords/` |
 | `frameworks/base`, `packages/apps/Settings` | `oblivios-platform/physical/grab-detection/` |
+| `frameworks/base` | `oblivios-platform/privacy/app-profiles/patches/frameworks-base/` |
+| `packages/modules/Permission` | `oblivios-platform/privacy/app-profiles/patches/packages-modules-permission/` |
+| `packages/providers/ContactsProvider` | `oblivios-platform/privacy/app-profiles/patches/packages-providers-contactsprovider/` |
+| `packages/providers/MediaProvider` | `oblivios-platform/privacy/app-profiles/patches/packages-providers-mediaprovider/` |
+| `system/sepolicy` | `oblivios-platform/privacy/app-profiles/patches/system-sepolicy/` |
+| `system/vold` | `oblivios-platform/privacy/app-profiles/patches/system-vold/` |
 | `frameworks/base`, `frameworks/native`, `packages/modules/Bluetooth`, `packages/modules/Connectivity`, `packages/modules/Uwb`, `packages/modules/Wifi`, `packages/services/Telephony`, `system/sepolicy`, `vendor/adevtool` | `oblivios-platform/privacy/compartments-profiles/` |
 | `packages/apps/Settings`, `packages/modules/Connectivity`, `packages/modules/DnsResolver`, `system/sepolicy`, `vendor/adevtool` | `oblivios-platform/privacy/exit/` |
 | `frameworks/native`, `packages/modules/Wifi`, `system/sepolicy` | `oblivios-platform/privacy/identity-surface/` |
@@ -34,6 +40,6 @@ exists only so a reader starting from `oblivios-manifest` can find the real loca
 `oblivios-platform`'s internal layout.
 
 Before trusting this table, confirm it's current: `grep -c '| \`' overlays/README.md`
-should equal the number of package rows above (19 as of 2026-11-16, the number of patch packages of `oblivios-platform`); if a
+should equal the number of package rows above (25 as of 2026-11-30, the number of patch packages of `oblivios-platform`); if a
 patch package exists in `oblivios-platform` with no row here, this index has
 drifted and needs a manual row added. The SBOM of `oblivios-docs` (`sbom/`) is built from the same mapping and fails when a package has no row.
