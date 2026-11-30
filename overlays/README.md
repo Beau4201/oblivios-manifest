@@ -21,7 +21,7 @@ per ObliviOS patch package of `oblivios-platform`, with the upstream projects it
 | `vendor/adevtool` | `oblivios-platform/memory/zram-size/` |
 | `frameworks/base`, `vendor/adevtool` | `oblivios-platform/passwords/` |
 | `frameworks/base`, `packages/apps/Settings` | `oblivios-platform/physical/grab-detection/` |
-| `frameworks/base`, `frameworks/native`, `packages/modules/Bluetooth`, `packages/modules/Connectivity`, `packages/modules/Wifi`, `packages/services/Telephony`, `system/sepolicy`, `vendor/adevtool` | `oblivios-platform/privacy/compartments-profiles/` |
+| `frameworks/base`, `frameworks/native`, `packages/modules/Bluetooth`, `packages/modules/Connectivity`, `packages/modules/Uwb`, `packages/modules/Wifi`, `packages/services/Telephony`, `system/sepolicy`, `vendor/adevtool` | `oblivios-platform/privacy/compartments-profiles/` |
 | `packages/apps/Settings`, `packages/modules/Connectivity`, `packages/modules/DnsResolver`, `system/sepolicy`, `vendor/adevtool` | `oblivios-platform/privacy/exit/` |
 | `frameworks/native`, `packages/modules/Wifi`, `system/sepolicy` | `oblivios-platform/privacy/identity-surface/` |
 | `frameworks/base`, `packages/modules/Connectivity`, `packages/providers/MediaProvider`, `system/sepolicy` | `oblivios-platform/privacy/linkability/` |
