@@ -32,6 +32,7 @@ per ObliviOS patch package of `oblivios-platform`, with the upstream projects it
 | `frameworks/native`, `packages/modules/Wifi`, `system/sepolicy` | `oblivios-platform/privacy/identity-surface/` |
 | `frameworks/base`, `packages/modules/Connectivity`, `packages/providers/MediaProvider`, `system/sepolicy` | `oblivios-platform/privacy/linkability/` |
 | `frameworks/base` | `oblivios-platform/privacy/screenshot-detection/` |
+| `frameworks/base`, `system/sepolicy` | `oblivios-platform/privacy/tripwire/` |
 | `packages/apps/Updater` | `oblivios-platform/release/ota-server-url/` |
 
 Each package's own `README.md`/`SOURCE.md` is the authoritative provenance
@@ -40,6 +41,6 @@ exists only so a reader starting from `oblivios-manifest` can find the real loca
 `oblivios-platform`'s internal layout.
 
 Before trusting this table, confirm it's current: `grep -c '| \`' overlays/README.md`
-should equal the number of package rows above (25 as of 2026-11-30, the number of patch packages of `oblivios-platform`); if a
+should equal the number of package rows above (26 as of 2026-12-13, the number of patch packages of `oblivios-platform`); if a
 patch package exists in `oblivios-platform` with no row here, this index has
 drifted and needs a manual row added. The SBOM of `oblivios-docs` (`sbom/`) is built from the same mapping and fails when a package has no row.
