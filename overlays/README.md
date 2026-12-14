@@ -9,7 +9,7 @@ per ObliviOS patch package of `oblivios-platform`, with the upstream projects it
 | Component trees | Package |
 | --- | --- |
 | `frameworks/base`, `packages/apps/Settings`, `packages/modules/Bluetooth`, `vendor/adevtool` | `oblivios-platform/airpods/` |
-| `build/make`, `frameworks/base` | `oblivios-platform/branding/boot/` |
+| `build/make`, `device/generic/goldfish`, `frameworks/base`, `vendor/adevtool` | `oblivios-platform/branding/boot/` |
 | `build/release`, `frameworks/base`, `frameworks/opt/telephony`, `packages/apps/DeskClock`, `packages/apps/Multiuser`, `packages/apps/Settings`, `packages/modules/AppSearch`, `packages/modules/Bluetooth`, `packages/modules/Wifi`, `packages/services/Mms`, `packages/services/Telecomm`, `packages/services/Telephony` | `oblivios-platform/credential/duress-unlock-decoy/` |
 | `frameworks/base`, `system/core`, `system/sepolicy` | `oblivios-platform/credential/duress-unlock-dummy/` |
 | `frameworks/base`, `system/sepolicy`, `vendor/adevtool` | `oblivios-platform/datamap/` |
