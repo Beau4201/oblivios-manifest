@@ -22,6 +22,9 @@ per ObliviOS patch package of `oblivios-platform`, with the upstream projects it
 | `frameworks/base`, `vendor/adevtool` | `oblivios-platform/passwords/` |
 | `frameworks/base`, `packages/apps/Settings` | `oblivios-platform/physical/grab-detection/` |
 | `frameworks/base` | `oblivios-platform/privacy/app-profiles/patches/frameworks-base/` |
+| `frameworks/libs/systemui` | `oblivios-platform/privacy/app-profiles/patches/frameworks-libs-systemui/` |
+| `packages/apps/Launcher3` | `oblivios-platform/privacy/app-profiles/patches/packages-apps-launcher3/` |
+| `packages/apps/Settings` | `oblivios-platform/privacy/app-profiles/patches/packages-apps-settings/` |
 | `packages/modules/Permission` | `oblivios-platform/privacy/app-profiles/patches/packages-modules-permission/` |
 | `packages/providers/ContactsProvider` | `oblivios-platform/privacy/app-profiles/patches/packages-providers-contactsprovider/` |
 | `packages/providers/MediaProvider` | `oblivios-platform/privacy/app-profiles/patches/packages-providers-mediaprovider/` |
@@ -42,6 +45,6 @@ exists only so a reader starting from `oblivios-manifest` can find the real loca
 `oblivios-platform`'s internal layout.
 
 Before trusting this table, confirm it's current: `grep -c '| \`' overlays/README.md`
-should equal the number of package rows above (27 as of 2026-12-15, the number of patch packages of `oblivios-platform`); if a
+should equal the number of package rows above (30 as of 2026-12-15, the number of patch packages of `oblivios-platform`); if a
 patch package exists in `oblivios-platform` with no row here, this index has
 drifted and needs a manual row added. The SBOM of `oblivios-docs` (`sbom/`) is built from the same mapping and fails when a package has no row.
