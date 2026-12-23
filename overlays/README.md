@@ -34,7 +34,7 @@ per ObliviOS patch package of `oblivios-platform`, with the upstream projects it
 | `packages/apps/Settings`, `packages/modules/Connectivity`, `packages/modules/DnsResolver`, `system/sepolicy`, `vendor/adevtool` | `oblivios-platform/privacy/exit/` |
 | `frameworks/native`, `packages/modules/Wifi`, `system/sepolicy` | `oblivios-platform/privacy/identity-surface/` |
 | `frameworks/base`, `packages/modules/Connectivity`, `packages/providers/MediaProvider`, `system/sepolicy` | `oblivios-platform/privacy/linkability/` |
-| `frameworks/base`, `packages/apps/Settings` | `oblivios-platform/privacy/private-space/` |
+| `frameworks/base`, `packages/apps/Launcher3`, `packages/apps/Settings`, `packages/modules/DnsResolver`, `system/core`, `system/vold` | `oblivios-platform/privacy/private-space/` |
 | `frameworks/base` | `oblivios-platform/privacy/screenshot-detection/` |
 | `frameworks/base`, `system/sepolicy` | `oblivios-platform/privacy/tripwire/` |
 | `packages/apps/Updater` | `oblivios-platform/release/ota-server-url/` |
